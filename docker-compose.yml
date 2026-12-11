@@ -19,7 +19,7 @@ services:
       - postgresql_password
 
   db:
-    image: pgvector/pgvector:0.8.6-pg18-trixie
+    image: pgvector/pgvector:1.0.0-pg18
     container_name: odoo20-db
     environment:
       - POSTGRES_DB=postgres
